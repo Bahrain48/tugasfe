@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protopolio</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <Header>
+        <h1>Selamat Datang Di Portopolio Saya</h1>
+        <nav>
+            <a href="#about">Tentang</a>
+            <a href="#experience">Pengalaman</a>
+            <a href="https://www.dicoding.com/users/bahrain/academies">Profile</a>
+        </nav>
+    </Header>
+    <Main>
+        <article>
+            <h2 id="about">Tentang Saya</h2>
+            <p>Halo, saya Muhammad Bahrain Arrafi, saya seorang pelajar di SMK Telkom Lampung. Saat ini saya duduk di
+                kelas 10 dengan jurusan Rekayasa Perangkat Lunak (RPL). Saya berusia 17 tahun dan memiliki minat yang
+                besar dalam bidang teknologi, khususnya dalam pengembangan perangkat lunak.
+                <br>
+
+                Selain itu, saya juga memiliki hobi bermain sepak bola. Bagi saya, sepak bola bukan hanya sekadar
+                hiburan, tetapi juga cara untuk menjaga kesehatan, melatih kerja sama tim, dan meningkatkan disiplin
+                diri.
+            </p>
+            <h2 id="experience">Pengalaman Saya</h2>
+            <p>Sebagai seorang pelajar kelas 10 di jurusan Rekayasa Perangkat Lunak (RPL) di SMK Telkom Lampung, saya
+                mulai mengenal dunia teknologi dan pemrograman sejak masuk sekolah ini. Awalnya saya belum terlalu paham
+                tentang coding, tetapi seiring berjalannya waktu saya mulai belajar dasar-dasarnya dan mencoba membuat
+                program sederhana.
+                <br>
+                Selain fokus belajar di bidang teknologi, saya juga aktif dalam kegiatan olahraga, khususnya bermain
+                sepak bola. Melalui hobi ini, saya belajar pentingnya kerja sama tim, disiplin, dan semangat pantang
+                menyerah. Pengalaman bermain sepak bola juga membantu saya menjaga keseimbangan antara belajar dan
+                aktivitas fisik.
+                <br>
+                Dari kedua hal tersebut, saya mendapatkan pengalaman berharga, yaitu bagaimana mengatur waktu dengan
+                baik antara belajar dan hobi, serta terus berkembang baik di bidang akademik maupun non-akademik.
+            </p> 
+        </article>
+        <aside>
+            <h2>Biodata Saya</h2>
+            <img src="img/PhotoProfile.jpeg" alt="saya" width="500px">
+            <p>Nama : Muhammad Bahrain Arrafi</p>
+            <p>Alamat   : Lampung - Indonesia</p>
+            <p>Profesi  : Pelajar, Rekayasa Perangkat Lunak</p>
+            <p>Email    : rafiarrafi118@gmail.com</p>
+        </aside>
+    </Main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Bahrain Arrafi. Semua Hak Dilindungi</p>
+        <p id="date"></p>
+    </footer>
+
+    <script>
+        const currentDate = new Date();
+        document.getElemenById('date').textcontent = 'Tanggal: ' + currentDate.toLocaleDateString
+    </script>
+    
+</body>
+
+</html>
